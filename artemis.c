@@ -1,4 +1,4 @@
-x|#include <stdio.h>    //Incluye la biblioteca estándar de entrada y salida.
+#include <stdio.h>    //Incluye la biblioteca estándar de entrada y salida.
 #include <math.h>   //Incluye funciones matemáticas.
 #include <string.h>     //Incluye funciones para trabajar con cadenas de caracteres.
 #include "artemis.h"    //Incluye nuestro archivo de cabecera.
